@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+transformers
+torch
+numpy
+pandas
+scikit-learn
+nltk
+emoji
+contractions

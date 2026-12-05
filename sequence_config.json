@@ -1,0 +1,7 @@
+{
+  "max_len": 50,
+  "vocab_size": 10000,
+  "embedding_dim": 128,
+  "padding": "post",
+  "truncating": "post"
+}
